@@ -35,6 +35,17 @@
 | **[Control](https://kaino.site)** | Gestión empresarial completa: ventas en ruta con GPS y auditoría antifraude, despacho, inventario, nómina, finanzas, facturación electrónica e-CF (DGII), dashboard en tiempo real, rutas con OSRM y asistente con IA | Flutter · Dart · Supabase · GitHub Actions · Vercel |
 | **Kaino Mobile** | App móvil de copy trading y comunidad social para traders | Mobile · REST APIs · Git · Agile |
 
+### 🧪 Proyectos de portafolio
+
+Proyectos abiertos que muestran en código lo que certifican mis cursos de Cisco Networking Academy y Santander Open Academy. Cada uno tiene pruebas automáticas y CI con GitHub Actions.
+
+| Proyecto | Qué hace | Certificación que respalda | Stack |
+|---|---|---|---|
+| **[subnet-planner](https://github.com/Benjamincuevas/subnet-planner)** | Calculadora de subredes y planificador VLSM que genera la configuración Cisco IOS para Packet Tracer | Networking Basics · Packet Tracer · Python Essentials 1 y 2 | Python |
+| **[log-sentinel](https://github.com/Benjamincuevas/log-sentinel)** | Analizador defensivo de logs SSH y web: fuerza bruta, accesos tras fallos, SQLi/XSS, reportes HTML/JSON | Introduction to Cybersecurity | Python |
+| **[asistente-ia-tickets](https://github.com/Benjamincuevas/asistente-ia-tickets)** | Triage de tickets con IA (Gemini/OpenAI o modo offline), enmascarado de datos personales y borradores de respuesta | Introduction to Modern AI · Automatizaciones y asistentes con IA · Automatización inteligente con IA | Python · Gemini · OpenAI |
+| **[sprint-board](https://github.com/Benjamincuevas/sprint-board)** | Tablero Scrum accesible con límites WIP, burndown y velocidad del sprint | Diseño UX/UI · Gestión ágil de proyectos | React · TypeScript · Vite |
+
 <br/>
 
 <h3 align="center">🛠️ Tecnologías</h3>
